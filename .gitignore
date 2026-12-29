@@ -1,0 +1,42 @@
+# ============================================================
+# BharatAI Pro — Code-on-GitHub, Data-Offline (.gitignore)
+# ============================================================
+
+# Local Databases (NEVER push to GitHub)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets, Keys & Encrypted Backups (NEVER push to GitHub)
+*.env
+.env
+.env.*
+*.key
+*.pem
+*.enc
+.backup_pass
+
+# Local Offline Data & Quarantine Directories
+bharatai_data/
+data/
+backups/
+quarantine/
+*.log
+
+# Large Model / Audio / Binary Artifacts
+*.gguf
+*.bin
+*.onnx
+*.wav
+*.mp3
+
+# Python & OS Junk
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db

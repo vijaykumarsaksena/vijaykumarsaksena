@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# BharatAI Pro — Pre-Commit Security Gate (Code-on-GitHub, Data-Offline)
+# Blocks sensitive extensions (.db/.sqlite/.env/.key/.pem/.enc/.backup_pass) and files > 25 MB.
+
+set -euo pipefail
+
+MAX_SIZE_BYTES=26214400
+BLOCKED_REGEX='\.(db|db-wal|db-shm|sqlite|sqlite3|env|key|pem|enc)$|(^|/)(\.env(\..*)?|\.backup_pass)$'
+
+FAILED=0
+
+while IFS= read -r -d '' file; do
+    if echo "$file" | grep -Eiq "$BLOCKED_REGEX"; then
+        echo "[BLOCKED] Sensitive/Offline file cannot be committed: $file"
+        FAILED=1
+    fi
+
+    if [ -f "$file" ]; then
+        size=$(wc -c < "$file" | tr -d ' ')
+        if [ "$size" -gt "$MAX_SIZE_BYTES" ]; then
+            echo "[BLOCKED] File exceeds 25 MB limit ($size bytes): $file"
+            FAILED=1
+        fi
+    fi
+done < <(git diff --cached --name-only --diff-filter=ACM -z)
+
+if [ "$FAILED" -ne 0 ]; then
+    echo ""
+    echo "Commit ABORTED by BharatAI Pro Code-on-GitHub, Data-Offline Guard."
+    echo "Remove blocked/large files with: git reset HEAD <file>"
+    exit 1
+fi
+
+exit 0

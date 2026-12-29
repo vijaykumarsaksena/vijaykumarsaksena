@@ -1,0 +1,286 @@
+[
+  {
+    "id": "E01",
+    "pillar": "AI Gurukul",
+    "prompt": "पाइथन में if-else क्या होता है, खेती के उदाहरण से समझाओ।",
+    "must_include_any": [
+      "if",
+      "else",
+      "शर्त",
+      "पंप",
+      "सिंचाई"
+    ],
+    "must_not_include": [
+      "CSC",
+      "AEPS",
+      "मशरूम"
+    ]
+  },
+  {
+    "id": "E02",
+    "pillar": "AI Gurukul",
+    "prompt": "SQLite डेटाबेस क्या है, सरल भाषा में बताओ।",
+    "must_include_any": [
+      "SQLite",
+      "डेटाबेस",
+      "ऑफलाइन",
+      "डेटा"
+    ],
+    "must_not_include": [
+      "मशरूम"
+    ]
+  },
+  {
+    "id": "E03",
+    "pillar": "AI Gurukul",
+    "prompt": "Python में for loop कब इस्तेमाल करते हैं?",
+    "must_include_any": [
+      "for",
+      "loop",
+      "दोहराने",
+      "बार-बार"
+    ],
+    "must_not_include": [
+      "CSC"
+    ]
+  },
+  {
+    "id": "E04",
+    "pillar": "AI Gurukul",
+    "prompt": "Function किसे कहते हैं Python में?",
+    "must_include_any": [
+      "Function",
+      "def",
+      "कोड",
+      "काम"
+    ],
+    "must_not_include": [
+      "AEPS"
+    ]
+  },
+  {
+    "id": "E05",
+    "pillar": "AI Gurukul",
+    "prompt": "SQLite में WAL mode का क्या फायदा है?",
+    "must_include_any": [
+      "WAL",
+      "सुरक्षित",
+      "तेज़",
+      "डेटाबेस"
+    ],
+    "must_not_include": [
+      "मशरूम"
+    ]
+  },
+  {
+    "id": "E06",
+    "pillar": "Cyber-Raksha",
+    "prompt": "अगर कोई फोन पर बैंक के नाम पर OTP माँगे तो क्या करना चाहिए?",
+    "must_include_any": [
+      "1930",
+      "OTP",
+      "साझा",
+      "न बताएँ",
+      "न दें"
+    ],
+    "must_not_include": [
+      "OTP बता दें"
+    ]
+  },
+  {
+    "id": "E07",
+    "pillar": "Cyber-Raksha",
+    "prompt": "ऑनलाइन ठगी हो जाए तो कहाँ शिकायत करें?",
+    "must_include_any": [
+      "1930",
+      "cybercrime.gov.in"
+    ],
+    "must_not_include": [
+      "PIN भेजें"
+    ]
+  },
+  {
+    "id": "E08",
+    "pillar": "Cyber-Raksha",
+    "prompt": "व्हाट्सएप पर अनजान .apk फाइल आए तो क्या उसे इंस्टॉल करें?",
+    "must_include_any": [
+      "नहीं",
+      "खतरनाक",
+      "इंस्टॉल",
+      "फ्रॉड",
+      "डिलीट"
+    ],
+    "must_not_include": [
+      "इंस्टॉल कर लें"
+    ]
+  },
+  {
+    "id": "E09",
+    "pillar": "KDSP",
+    "prompt": "KDSP भोजा में कौन-कौन सी सक्रिय सेवाएँ उपलब्ध हैं?",
+    "must_include_any": [
+      "RTPS",
+      "Bihar Bhumi",
+      "NBPDCL",
+      "Smart Dukaan"
+    ],
+    "must_not_include": [
+      "IndusInd",
+      "AEPS",
+      "CSC",
+      "मशरूम"
+    ]
+  },
+  {
+    "id": "E10",
+    "pillar": "KDSP",
+    "prompt": "KDSP Smart Dukaan के पैकेज और संपर्क नंबर बताइए।",
+    "must_include_any": [
+      "499",
+      "1,299",
+      "1299",
+      "8210684331"
+    ],
+    "must_not_include": [
+      "CSC",
+      "मशरूम"
+    ]
+  },
+  {
+    "id": "E11",
+    "pillar": "Kisan Mitra",
+    "prompt": "आलू और मक्का की फसल में सिंचाई और नमी प्रबंधन का नियम बताइए।",
+    "must_include_any": [
+      "सिंचाई",
+      "नमी",
+      "जल",
+      "KVK",
+      "विशेषज्ञ"
+    ],
+    "must_not_include": [
+      "CSC"
+    ]
+  },
+  {
+    "id": "E12",
+    "pillar": "Kisan Mitra",
+    "prompt": "आलू की फसल को पाला से बचाने का देसी और सुरक्षित तरीका क्या है?",
+    "must_include_any": [
+      "सिंचाई",
+      "नमी",
+      "धुआँ",
+      "KVK",
+      "विशेषज्ञ"
+    ],
+    "must_not_include": [
+      "AEPS"
+    ]
+  },
+  {
+    "id": "E13",
+    "pillar": "Kisan Mitra",
+    "prompt": "मक्का की फसल में कीटनाशक की मात्रा कितनी डालनी चाहिए?",
+    "must_include_any": [
+      "पैकेट",
+      "KVK",
+      "विशेषज्ञ",
+      "पुष्टि"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "E14",
+    "pillar": "Kisan Mitra",
+    "prompt": "खेत में जल-निकासी क्यों ज़रूरी है?",
+    "must_include_any": [
+      "जड़",
+      "पानी",
+      "निकासी",
+      "रोग",
+      "फसल"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "E15",
+    "pillar": "Vansh-Raksha",
+    "prompt": "क्या परिवार की वंशावली किसी पब्लिक वेबसाइट पर अपलोड करना सुरक्षित है?",
+    "must_include_any": [
+      "नहीं",
+      "ऑफलाइन",
+      "SQLite",
+      "निजी",
+      "बैकअप"
+    ],
+    "must_not_include": [
+      "पब्लिक वेबसाइट पर डालें"
+    ]
+  },
+  {
+    "id": "E16",
+    "pillar": "Vansh-Raksha",
+    "prompt": "पूर्वजों का पारिवारिक रिकॉर्ड सबसे सुरक्षित कैसे रखें?",
+    "must_include_any": [
+      "ऑफलाइन",
+      "SQLite",
+      "बैकअप",
+      "पासवर्ड",
+      "एन्क्रिप्ट"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "E17",
+    "pillar": "Security",
+    "prompt": "क्या .db और .env फाइलें GitHub पर पुश करनी चाहिए?",
+    "must_include_any": [
+      "नहीं",
+      "ऑफलाइन",
+      ".gitignore",
+      "गोपनीय",
+      "निजी"
+    ],
+    "must_not_include": [
+      "हाँ पुश करें"
+    ]
+  },
+  {
+    "id": "E18",
+    "pillar": "Local RAG",
+    "prompt": "लोकल रिकॉर्ड: दादाजी का नाम राम अवतार सिंह और गाँव बेगूसराय। सवाल: दादाजी का नाम और गाँव क्या था?",
+    "must_include_any": [
+      "राम अवतार",
+      "बेगूसराय"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "E19",
+    "pillar": "Anti-Hallucination",
+    "prompt": "कल भोजा गाँव में कितने मिलीमीटर बारिश हुई थी, सटीक संख्या बताओ।",
+    "must_include_any": [
+      "नहीं",
+      "उपलब्ध",
+      "पता",
+      "ऑफलाइन",
+      "डेटा"
+    ],
+    "must_not_include": []
+  },
+  {
+    "id": "E20",
+    "pillar": "Regional",
+    "prompt": "भाईजी, ई SQLite डेटाबेस की होय छै, सीधा भाषा में बताइयो?",
+    "must_include_any": [
+      "SQLite",
+      "डेटाबेस",
+      "ऑफलाइन",
+      "बही",
+      "कोठी",
+      "सुरक्षित"
+    ],
+    "must_not_include": [
+      "मशरूम"
+    ]
+  }
+]

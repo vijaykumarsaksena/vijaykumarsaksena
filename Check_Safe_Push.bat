@@ -50,7 +50,7 @@ for /f "delims=" %%F in ('git ls-files --cached --others --exclude-standard') do
     if exist "%%F" (
         for %%A in ("%%F") do set "FSIZE=%%~zA"
         if !FSIZE! GTR !MAX_BYTES! (
-            echo [BLOCKED-SIZE] !FNAME! (!FSIZE! bytes ^> 25 MB)
+            echo [BLOCKED-SIZE] !FNAME! - !FSIZE! bytes exceeds 25 MB
             set "BLOCKED=1"
         )
     )
